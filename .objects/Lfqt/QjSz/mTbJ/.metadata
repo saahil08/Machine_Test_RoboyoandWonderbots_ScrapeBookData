@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome All products  Books to Scrape - Sandbo(1)",
+  "Type": "Screen",
+  "Id": "mTbJPcc3CUOs8qdKZQDJ9w",
+  "Reference": "B7e1fAjBnUCDseIH-ogjZg/mTbJPcc3CUOs8qdKZQDJ9w",
+  "ParentRef": "B7e1fAjBnUCDseIH-ogjZg/QjSzdwzg8ES2l3-EVHfrOA",
+  "Created": "2026-10-04T21:40:00.3889429Z",
+  "Updated": "2026-10-04T21:40:00.3889429Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

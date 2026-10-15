@@ -1,0 +1,211 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:umae="clr-namespace:UiPath.Mail.Activities.Enums;assembly=UiPath.Mail.Activities" xmlns:umame="clr-namespace:UiPath.MicrosoftOffice365.Activities.Mail.Enums;assembly=UiPath.Mail.Activities" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.Mail.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Mail.SMTP.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Linq.AsyncEnumerable</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1281,1299" sap2010:WorkflowViewState.IdRef="Sequence_3">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="650,1276" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="strLowestPrice" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome All products  Books to Scrape - Sandbo(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,1193" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="6b5b59ee-f171-4428-a6ac-b75faa154766" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,998" sap2010:WorkflowViewState.IdRef="Sequence_4">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="sd2:DataTable" Name="dt_BookData" />
+                <Variable x:TypeArguments="x:String" Name="strBookName" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NExtractDataGeneric x:TypeArguments="sd2:DataTable" ContinueOnError="True" DisplayName="Extract Table Data 'OL'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Book Name'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Book Price'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='h3' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='p' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[dt_BookData]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,143" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_3" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="6b5b59ee-f171-4428-a6ac-b75faa154766" Version="V5">
+                <uix:NExtractDataGeneric.Target>
+                  <uix:TargetAnchorable BrowserURL="https://books.toscrape.com/" ContentHash="Uw4rmeBGDU6peQa5IP2HFA" DesignTimeRectangle="394, 192, 900, 2050" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='OL' /&gt;" Guid="13106590-caa2-4361-914a-3914d1bb8904" InformativeScreenshot="ef2bb8766b203b3ce80829370ec04e19.jpg" Reference="B7e1fAjBnUCDseIH-ogjZg/W_klKrPuFUyFd7Uvy4UYeA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='All products | Books to Scrape - Sandbox' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NExtractDataGeneric.Target>
+              </uix:NExtractDataGeneric>
+              <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[strLowestPrice]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[dt_BookData.AsEnumerable().Min(Function(x) Convert.ToDecimal(x("Book Price").ToString.Replace("£","").Trim())).tostring()]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[strBookName]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[dt_BookData.AsEnumerable().Where(Function(row) Convert.ToDecimal(row("Book Price").ToString.Replace("£","").Trim()) =convert.ToDecimal(strLowestPrice)).Select(Function(row) row("Book Name").ToString()).first()]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[strBookName +&quot;and&quot; + strLowestPrice]" />
+              <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="Existing" Body="[String.Format(&quot;Hi Requestor price with lowest book name is {0} and the lowest price is {1}&quot;, strBookName, strLowestPrice)]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="416,270" sap2010:WorkflowViewState.IdRef="SendMail_1" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="Book with price" To="saahil.shaikh996@gmail.com" UseISConnection="False" UseRichTextEditor="True">
+                <ui:SendMail.AttachmentsBackup>
+                  <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="Existing">
+                    <usau:BackupSlot.BackupValues>
+                      <scg:Dictionary x:TypeArguments="umame:AttachmentInputMode, scg:List(x:Object)" />
+                    </usau:BackupSlot.BackupValues>
+                  </usau:BackupSlot>
+                </ui:SendMail.AttachmentsBackup>
+                <ui:SendMail.ConnectionDetailsBackupSlot>
+                  <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="LegacyConfiguration">
+                    <usau:BackupSlot.BackupValues>
+                      <scg:List x:TypeArguments="x:Object" x:Key="IntegrationService" Capacity="1">
+                        <x:Null />
+                      </scg:List>
+                    </usau:BackupSlot.BackupValues>
+                  </usau:BackupSlot>
+                </ui:SendMail.ConnectionDetailsBackupSlot>
+                <ui:SendMail.Files>
+                  <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                </ui:SendMail.Files>
+              </ui:SendMail>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-8, -8, 1382, 744" BrowserType="Chrome" ContentHash="W3ZwYTnhgEeZ2SnCGB34hw" IconBase64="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" InformativeScreenshot="0792b9ea6f799c22ea834f3e9b07a7f3.jpg" Reference="B7e1fAjBnUCDseIH-ogjZg/mTbJPcc3CUOs8qdKZQDJ9w" Selector="&lt;html app='chrome.exe' title='All products | Books to Scrape - Sandbox' /&gt;" Url="https://books.toscrape.com/" Version="V3" />
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>
